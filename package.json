@@ -1,0 +1,28 @@
+{
+  "name": "testandovibinet",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Starter de jogo multiplayer com VibiNet usando servidor oficial.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:web": "vite build",
+    "build": "npm run build:web",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vibinet",
+    "multiplayer",
+    "game",
+    "starter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "vibinet": "^0.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.1.1"
+  }
+}

@@ -15,10 +15,16 @@ Este starter **não contém código de self-host** e **não define `server`** no
 ```bash
 npm install
 cp .env.example .env
-npm run dev
+npm start
 ```
 
 Abra `http://localhost:5173`.
+Ao rodar `npm start`, o terminal também mostra 2 links fixos de teste na mesma sala:
+
+- Player A: `http://localhost:5173/?room=sala-exemplo&char=A`
+- Player B: `http://localhost:5173/?room=sala-exemplo&char=B`
+
+Obs.: o `npm start` usa porta fixa `5173` para garantir que esses links sempre funcionem.
 
 ## Estrutura principal
 
@@ -44,5 +50,6 @@ Você pode ajustar:
 ## Scripts
 
 - `npm run dev`: ambiente de desenvolvimento.
+- `npm start`: atalho curto para desenvolvimento + links prontos de Player A/B.
 - `npm run build`: build de produção.
 - `npm run preview`: preview da build.

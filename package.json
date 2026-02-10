@@ -5,6 +5,7 @@
   "description": "Starter de jogo multiplayer com VibiNet usando servidor oficial.",
   "type": "module",
   "scripts": {
+    "start": "node scripts/start-with-links.mjs",
     "dev": "vite",
     "build:web": "vite build",
     "build": "npm run build:web",

@@ -2,7 +2,7 @@
   "name": "testandovibinet",
   "private": true,
   "version": "0.1.0",
-  "description": "Starter de jogo multiplayer com VibiNet usando servidor oficial.",
+  "description": "Starter de jogo multiplayer com VibiNet usando wss://net.vibistudiotest.site.",
   "type": "module",
   "scripts": {
     "start": "node scripts/start-with-links.mjs",

@@ -27,6 +27,7 @@ const PLAYER_SIZE = 24;
 const GRID = 48;
 const tick_rate = 24;
 const tolerance = 300;
+const SERVER_URL = "wss://net.vibistudiotest.site";
 
 const initial: State = {};
 
@@ -123,7 +124,7 @@ app.innerHTML = `
       <header class="header">
         <h1 class="title">VibiNet Starter</h1>
         <p class="status" id="status">
-          Sincronizando com o servidor oficial...
+          Sincronizando com ${SERVER_URL}...
         </p>
       </header>
       <canvas id="game" class="game-canvas" width="${GAME_WIDTH}" height="${GAME_HEIGHT}"></canvas>
@@ -205,6 +206,7 @@ roomLabel.textContent = room;
 
 const game = new VibiNet.game<State, Post>({
   room,
+  server: SERVER_URL,
   initial,
   on_tick,
   on_post,
@@ -216,8 +218,8 @@ const game = new VibiNet.game<State, Post>({
     if (!me) return remote_state;
     return { ...remote_state, [player_char]: me };
   },
-  // Deliberadamente sem `server`, então usa o oficial:
-  // wss://net.studiovibi.com
+  // Endpoint fixo deste starter:
+  // wss://net.vibistudiotest.site
 });
 
 const pressed = new Set<KeyTag>();

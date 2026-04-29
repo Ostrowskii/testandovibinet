@@ -1,10 +1,10 @@
-# Starter VibiNet (Servidor Oficial)
+# Starter VibiNet (net.vibistudiotest.site)
 
-Projeto base para iniciar um jogo multiplayer com [`vibinet`](https://www.npmjs.com/package/vibinet), usando o servidor oficial da biblioteca.
+Projeto base para iniciar um jogo multiplayer com [`vibinet`](https://www.npmjs.com/package/vibinet), apontando para `wss://net.vibistudiotest.site`.
 
-Este starter **não contém código de self-host** e **não define `server`** no cliente, então usa o padrão oficial automaticamente:
+Este starter usa um endpoint fixo do `vibinet` no cliente:
 
-- `wss://net.studiovibi.com`
+- `wss://net.vibistudiotest.site`
 
 ## Requisitos
 
